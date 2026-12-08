@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore EduBot's recorded explanations, reading and software study plans, screened messages and a scripted quiz replay.">
+  <meta name="theme-color" content="#221940">
+  <title>EduAgents | Example Run Explorer</title>
+  <link rel="canonical" href="https://jsmboli.github.io/eduagents/runs.html">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/runs.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header"><div class="wrap header-row">
+    <a href="./" class="brand"><span class="brand-mark" aria-hidden="true">E</span> EduAgents</a>
+    <nav aria-label="Main navigation"><a href="./">Overview</a><a aria-current="page" href="runs.html">Example runs</a><a href="https://github.com/JSMboli/EduAgents">GitHub</a><a href="../projects.html#eduagents">Profile</a></nav>
+  </div></header>
+
+  <main id="main" class="wrap explorer">
+    <div class="explorer-intro"><p class="kicker">EduBot by Evaextra</p><h1>Example Run Explorer</h1>
+      <p class="lede">Compare explanations, inspect study plans and see how EduBot handles a screened message. Recorded examples come from the project repository. The quiz is a browser replay of a scripted-provider test.</p></div>
+    <div class="filters" role="group" aria-label="Filter example runs" hidden>
+      <button type="button" data-filter="all" aria-pressed="true">All examples</button>
+      <button type="button" data-filter="explain" aria-pressed="false">Explain</button>
+      <button type="button" data-filter="practice" aria-pressed="false">Practice</button>
+      <button type="button" data-filter="plan" aria-pressed="false">Study plans</button>
+      <button type="button" data-filter="screening" aria-pressed="false">Screening</button>
+    </div>
+    <p id="count" class="count" role="status">5 examples</p>
+
+    <div class="runs">
+      <article class="run run-wide" id="sky" data-kind="explain">
+        <div class="run-copy"><p class="run-meta">Recorded conversations · Explain</p><h2>Why is the sky blue?</h2>
+          <p>Both conversations start with the same question. Compare how the replies introduce the idea.</p>
+          <div class="comparison">
+            <section><h3>Ages 5–8</h3><blockquote>“We can learn about why the sky is blue by looking at how light moves through the air.”</blockquote><p>The reply uses a rainbow and familiar objects to introduce light.</p><a href="https://github.com/JSMboli/EduAgents/blob/main/examples_runs/edubot-conversation_5-8.md">Read the ages 5–8 conversation</a></section>
+            <section><h3>Technical explanation</h3><blockquote>“The atmosphere scatters light”</blockquote><p>The reply names Rayleigh scattering and introduces how wavelength affects scattering.</p><a href="https://github.com/JSMboli/EduAgents/blob/main/examples_runs/edubot-conversation%20%281%29.md">Read the technical conversation</a></section>
+          </div>
+          <p class="review"><strong>Review note.</strong> The younger reply describes blue light as “bending”. Scattering is the more accurate description here. <a href="https://spaceplace.nasa.gov/blue-sky/en/">See NASA’s explanation</a>.</p>
+        </div>
+        <a class="capture" href="assets/sky-younger.webp" data-image><img src="assets/sky-younger.webp" width="1520" height="922" loading="lazy" alt="Recorded EduBot conversation showing a younger learner’s explanation of why the sky is blue."><span>Enlarge screenshot</span></a>
+      </article>
+
+      <article class="run" id="reading" data-kind="plan">
+        <div class="run-copy"><p class="run-meta">Recorded conversation · Study plan</p><h2>Practise reading over two weeks</h2><p>For ages 5–8, the plan breaks reading into short activities such as previewing a picture book and practising letter sounds. The table pairs activities with ways to check progress.</p><a href="https://github.com/JSMboli/EduAgents/blob/main/examples_runs/edubot-conversation_5-8.md">Read the recorded plan</a></div>
+        <a class="capture" href="assets/reading-plan.webp" data-image><img src="assets/reading-plan.webp" width="1520" height="851" loading="lazy" alt="Ages 5–8 reading plan with a table of activities and suggestions for checking progress."><span>Enlarge screenshot</span></a>
+      </article>
+
+      <article class="run" id="software" data-kind="plan">
+        <div class="run-copy"><p class="run-meta">Recorded screenshot · Study plan</p><h2>Plan a path into software engineering</h2><p>The study coach divides a broad career goal into stages covering fundamentals, computer science, projects and job preparation. This is an example of how EduBot structures a long-term plan.</p><a href="https://github.com/JSMboli/EduAgents/blob/main/examples_runs/Screenshot%202026-11-20%20at%2009.32.59.png">View the source capture</a></div>
+        <a class="capture" href="assets/software-plan.webp" data-image><img src="assets/software-plan.webp" width="1520" height="879" loading="lazy" alt="EduBot study plan with a timeline for foundations, computer science, specialisation, projects and job preparation."><span>Enlarge screenshot</span></a>
+      </article>
+
+      <article class="run" id="quiz" data-kind="practice">
+        <div class="run-copy"><p class="run-meta">Scripted-provider test · Practice</p><h2>Reveal feedback after an answer</h2><p>Try the arithmetic question from EduAgents’ automated test. In EduBot, the server grades the first answer and returns that result on later submissions.</p>
+          <form id="quiz-demo" hidden>
+            <fieldset><legend>What is 2 + 3?</legend><div class="quiz-options">
+              <label><input type="radio" name="answer" value="4" required> 4</label><label><input type="radio" name="answer" value="5"> 5</label><label><input type="radio" name="answer" value="6"> 6</label>
+            </div></fieldset>
+            <div class="quiz-actions"><button class="button primary" type="submit">Check answer</button><button class="button secondary" type="reset" hidden>Reset replay</button></div>
+            <p class="quiz-result" role="status" hidden></p>
+          </form>
+          <noscript><p>The scripted question is “What is 2 + 3?”. Open the test below to see the grading checks.</p></noscript>
+          <a href="https://github.com/JSMboli/EduAgents/blob/main/backend/tests/test_edubot.py">Inspect the automated test</a>
+        </div>
+      </article>
+
+      <article class="run" id="screened" data-kind="screening">
+        <div class="run-copy"><p class="run-meta">Recorded screenshot · Screening</p><h2>Show a fallback for screened content</h2><p>The workspace labels the input as screened and presents a short educational redirection. The capture shows the visible response for this example.</p><a href="https://github.com/JSMboli/EduAgents/blob/main/backend/services.py">Read how screening works</a></div>
+        <a class="capture" href="assets/screened.webp" data-image><img src="assets/screened.webp" width="1520" height="880" loading="lazy" alt="EduBot workspace displaying message-screened notices and brief educational redirections."><span>Enlarge screenshot</span></a>
+      </article>
+    </div>
+  </main>
+  <dialog id="screenshot-reader" aria-labelledby="screenshot-title">
+    <div class="dialog-head"><h2 id="screenshot-title">Screenshot</h2><button class="button secondary" type="button">Close</button></div>
+    <img alt="">
+    <a class="original" href="assets/studio.webp">Open image file</a>
+  </dialog>
+  <footer class="footer"><div class="wrap footer-row"><strong>EduAgents · EduBot by Evaextra</strong><a href="https://github.com/JSMboli/EduAgents/tree/main/examples_runs">Original run files</a><a href="./#reproduce">Run EduBot locally</a></div></footer>
+</body>
+</html>
