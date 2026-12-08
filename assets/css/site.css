@@ -110,3 +110,12 @@ img{max-width:100%;height:auto;display:block}svg{width:22px;height:22px}h1,h2,h3
 @media(max-width:780px){.experience-summary-grid{grid-template-columns:1fr}.career-timeline .timeline-entry{grid-template-columns:105px 18px minmax(0,1fr);gap:11px}.career-timeline .timeline-body{padding:21px 19px}.career-timeline .timeline-date{font-size:.78rem;padding-top:24px}}
 @media(max-width:530px){.career-timeline .timeline-entry{grid-template-columns:17px minmax(0,1fr);column-gap:13px}.career-timeline .timeline-date{grid-column:2;grid-row:1;padding:0 0 5px;font-size:.82rem}.career-timeline .timeline-stroke{grid-column:1;grid-row:1/span 2}.career-timeline .timeline-stroke span{margin-top:6px}.career-timeline .timeline-body{grid-column:2;grid-row:2;margin-bottom:18px;padding:21px 17px}.career-timeline .timeline-body h3{font-size:1.22rem}.career-detail{font-size:.88rem}.experience-jump a{font-size:.8rem}}
 @media print{.career-timeline .timeline-body{box-shadow:none;break-inside:avoid}.career-timeline .timeline-date{break-after:avoid}.experience-jump{display:none}}
+
+.portfolio-teaser--featured,.applied-card--featured{grid-column:1/-1}
+.applied-card--featured .visual-path{padding-inline:16px}
+.applied-card--featured .path-step b{font-size:.9rem}
+@media screen and (min-width:781px){
+  .applied-card--featured{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.65fr)}
+  .applied-card--featured .applied-visual{height:auto;border-bottom:0;border-right:1px solid var(--border)}
+}
+@media screen and (max-width:780px){.applied-card--featured .applied-visual{height:140px}}
